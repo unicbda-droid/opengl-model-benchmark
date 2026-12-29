@@ -51,8 +51,10 @@ Ollama's API supplies exact `created_at`, `eval_count`, `eval_duration`,
 
 The AI writes everything into its own folder **`results/<model-name>/`**: a readable
 `chat.md` (chat + reasoning, decisions, error corrections), a results table with
-**ISO 8601 timestamps, elapsed times, tokens, and tokens/s** per lesson, build logs,
-sources, and PNG frames (`frame_01.png`, `frame_02.png`).
+**ISO 8601 timestamps, elapsed times, tokens, tokens/s, and PASS/FAIL per task**
+(build, run, non-blank frame check) for all 43 lessons, build logs, sources, and PNG
+frames (`frame_01.png`, `frame_02.png`). Every one of the 43 results is tested
+individually — compiled, launched headless with Xvfb, and frame-checked.
 
 After each run, upload that model's results to GitHub (no script):
 

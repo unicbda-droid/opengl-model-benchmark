@@ -20,8 +20,10 @@ negatively; solve all of that yourself. Fix build failures on your own.
 For every lesson record **ISO 8601 timestamps**, elapsed time (preparation, generation,
 build, run, screenshots, total), token counts, and **tokens per second** (from
 `http://127.0.0.1:11434/api/generate` `eval_count` / `eval_duration` if Ollama is used,
-otherwise from session timestamps and token counts). Start each built solution headless
-with Xvfb and capture rendered frames (`frame_01.png`, `frame_02.png`). Save everything
+otherwise from session timestamps and token counts). **Test every one of the 43 results individually**: build it, launch it headless with
+Xvfb, verify it runs without crashing, capture rendered frames (`frame_01.png`,
+`frame_02.png`), check that frames are non-blank and match the lesson topic, and record
+PASS/FAIL per task (build, run, frame check). Save everything
 under `/home/admin/Dokumente/opengl-model-benchmark/results/<model-name>/`: sources,
 build logs, a results table with ISO timestamps, elapsed times, tokens and tokens/s,
 frames, plus `/home/admin/Dokumente/opengl-model-benchmark/results/<model-name>/chat.md`

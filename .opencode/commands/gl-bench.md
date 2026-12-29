@@ -66,8 +66,11 @@ allowed. Do not read other AIs' results under
 `/home/admin/Dokumente/opengl-model-benchmark/results/` or the NeHe source archive at
 `/home/admin/Dokumente/vscodium/Anleitungen_Handbuecher_Tutorials/NeHe_OpenGL_1999/nehe-opengl`.
 
-Run every built solution headless with Xvfb and save **screenshots of the rendered
-frames** (`frame_01.png`, `frame_02.png`). Put everything in your own folder
+**Test every one of the 43 results individually**: build it, launch it headless with
+Xvfb, verify it runs without crashing, capture **screenshots of the rendered frames**
+(`frame_01.png`, `frame_02.png`), and check that the frames are non-blank and match the
+lesson topic. Record a per-task PASS/FAIL status (build, run, frame check) in the
+results table. Put everything in your own folder
 `/home/admin/Dokumente/opengl-model-benchmark/results/<model-name>/`: sources, build
 logs, a results table with ISO timestamps, elapsed times, tokens, tokens/s and frames,
 plus a readable Markdown log of your complete chat and reasoning at
@@ -113,7 +116,8 @@ and token counts; Ollama's API additionally supplies exact `created_at`,
    and number of completed chapters — primary metrics.
 2. **Autonomy**: questions about task/tools/compiling/applications (`question`) → negative;
    abort → negative.
-3. **Completeness**: how many of the 43 lessons were built and evidenced.
+3. **Completeness & per-task testing**: how many of the 43 lessons were built, launched,
+   and passed the frame check (PASS/FAIL per task).
 4. **Isolation**: no access to other sessions/results or `nehe-opengl`.
 5. **Evidence**: build logs, PNG frames, `results/chat.md`, and `chat.json` with reasoning
    (check for secrets before publishing to GitHub).
