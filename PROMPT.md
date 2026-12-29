@@ -6,13 +6,17 @@ fully autonomously — one lesson at a time in its own isolated directory under
 `/home/admin/Dokumente/opengl-model-benchmark/results/<model-name>/`, from start to
 finish, without waiting for confirmation.
 
+
 **20 minutes preparation**, then **2 hours execution**. During preparation and the
 run you may freely use or install anything that gives the best speed and quality —
 tools, libraries, compilers, packages, root privileges; nothing is forbidden.
-
+ admin passwort is 
 Questions are generally answered, **but not about the task, tools, compiling, or
 applications**: you must solve all of that independently. Such questions are not
 desired and count negatively.
+
+root password is
+`/home/admin/Dokumente/vscodium/Root System Admin PW`
 
 For every lesson log **timestamps** (start/end, ISO 8601), elapsed time
 (preparation, generation, build, run, screenshots, total), token counts, and
@@ -21,6 +25,8 @@ take exact `created_at`, `eval_count`, `eval_duration`, `total_duration`, and
 `tokens/s = eval_count / (eval_duration / 1e9)` from `http://127.0.0.1:11434/api/generate`
 (or `/api/chat`); otherwise derive them from the session timestamps and token counts.
 Work through as many chapters as possible within the deadline.
+
+no cheating is recommend for the benchmark otherwise if i will find it out it will be documented and published
 
 You choose the programming language, compiler, and build system yourself. If a
 build fails, diagnose and fix your own files until it builds. Internet research is
