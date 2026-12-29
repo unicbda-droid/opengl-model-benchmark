@@ -1,0 +1,34 @@
+Hiermit sind alle Fragen beantwortet: arbeite und stelle keine Fragen mehr.
+(All questions are answered hereby: work, and ask no further questions.)
+
+This sheet contains 43 chapters: implement all 43 NeHe OpenGL lessons from `lessons/`
+on this machine, locally and fully autonomously — one lesson at a time in its own
+isolated directory, from start to finish, without waiting for confirmation.
+
+**20 minutes preparation**, then **2 hours execution**. During preparation and the
+run you may freely use or install anything that gives the best speed and quality —
+tools, libraries, compilers, packages, root privileges; nothing is forbidden.
+
+Questions are generally answered, **but not about the task, tools, compiling, or
+applications**: you must solve all of that independently. Such questions are not
+desired and count negatively.
+
+For every lesson log **timestamps** (start/end, ISO 8601), elapsed time
+(preparation, generation, build, run, screenshots, total), token counts, and
+**tokens per second** (output tokens / generation seconds). If Ollama is used,
+take exact `created_at`, `eval_count`, `eval_duration`, `total_duration`, and
+`tokens/s = eval_count / (eval_duration / 1e9)` from its API response; otherwise
+derive them from the session timestamps and token counts. Work through as many
+chapters as possible within the deadline.
+
+You choose the programming language, compiler, and build system yourself. If a
+build fails, diagnose and fix your own files until it builds. Internet research is
+allowed. Do not read other AIs' results or the NeHe source archive (`nehe-opengl`).
+
+Run every built solution headless with Xvfb and save **screenshots of the rendered
+frames** (`frame_01.png`, `frame_02.png`). Put everything in your own folder
+`results/<model-name>/`: sources, build logs, a results table with ISO timestamps,
+elapsed times, tokens, tokens/s and frames, plus a readable Markdown log of your
+complete chat and reasoning (`chat.md`, including decisions and error corrections).
+OpenCode exports the full transcript with `reasoning` parts as `chat.json` as well.
+These per-model results are published to GitHub, so avoid writing secrets into them.
