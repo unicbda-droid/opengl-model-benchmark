@@ -75,7 +75,7 @@ git push
 
 ## Data
 
-- `PROMPT.md` — single identical sheet (first attempt, English, German opening line)
+- `PROMPT.md` — single identical sheet (first attempt, fully English, absolute paths)
 - `PROMPT_V2.md` — new instruction for second attempt after cleared memory
 - `.opencode/commands/gl-bench.md` — OpenCode command explaining the setup
 - `lessons/` — the 43 extracted NeHe lesson texts
